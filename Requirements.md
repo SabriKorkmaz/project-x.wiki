@@ -1,6 +1,4 @@
 
-# Requirements
-
 | #  | Description |
 | -- | ----------- |
 | 1  | Users will be able to login       |
