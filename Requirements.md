@@ -1,4 +1,4 @@
-| #      | Description |
-| ----------- | ----------- |
-| 1      | Title       |
-| 1   | Text        |
+| #  | Description |
+| -- | ----------- |
+| 1  | Title       |
+| 1  | Text        |
