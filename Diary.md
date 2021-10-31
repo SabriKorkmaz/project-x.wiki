@@ -1,4 +1,4 @@
-#17.10.2021
+# 17.10.2021
 # Git
 Linus Torvalds's second gift for software developers. It was actually done for Linux kernel developers however Linus Torvalds big ego made it open source. :)
 
