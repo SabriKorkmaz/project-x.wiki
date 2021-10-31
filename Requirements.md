@@ -1,4 +1,4 @@
-| Syntax      | Description |
+| #      | Description |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| 1      | Title       |
+| 1   | Text        |
