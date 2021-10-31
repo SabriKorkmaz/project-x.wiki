@@ -16,5 +16,5 @@
 | 13 | Users can approve its service attendees        |
 | 14  | Users can decline its service attendees        |
 | 15 | Users can list their service attendees         |
-| 16 | Users will be gathered credits by hours they give service       |
+| 16 | Users will be gaither credits by hours they give service     |
 | 17 | Users will lose credits by hours they take service      |
