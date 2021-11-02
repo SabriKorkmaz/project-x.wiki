@@ -6,5 +6,5 @@ On the landing page;
 However, as a guest user,  
 - He couldn't do much and he realized he had to sign up. 
 After signing up, 
--he was able to open the details of the search result and create events etc.
+- He was able to open the details of the search result and create events etc.
 # Mockups
