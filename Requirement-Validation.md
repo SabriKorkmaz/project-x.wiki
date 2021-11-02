@@ -8,4 +8,9 @@ However, as a guest user,
 After signing up, 
 - He was able to open the details of the search result and create events etc.
 # Mockups
-## ![](https://share.balsamiq.com/c/jpM87ra4ot9wgY27FgBjRe.png)Landing Page
+## Landing Page
+![](https://github.com/SabriKorkmaz/project-x/blob/main/1.png?raw=true)
+## Search Result
+![](https://github.com/SabriKorkmaz/project-x/blob/main/2.png?raw=true)
+## Detail 
+![](https://github.com/SabriKorkmaz/project-x/blob/main/3.png?raw=true)
