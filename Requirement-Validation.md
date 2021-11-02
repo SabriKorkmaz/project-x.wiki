@@ -7,7 +7,10 @@ However, as a guest user,
 - He couldn't do much and he realized he had to sign up.<br>
 After signing up, 
 - He was able to open the details of the search result and create events etc.
-## Scenario-2: Ahmet is an electric guitarist. He started making music in a bar with his friends. He wants to get comments from different people who are knowledgeable about this subject. Heard of the project-x website and signed up. Search for an event here but can't find it and create an event. He limited the event to 40 people and created it at a certain place and time.
+## Scenario-2: Ahmet is an electric guitarist. He started making music in a bar with his friends. He wants to get comments from different people who are knowledgeable about this subject. 
+- Heard of the project-x website and signed up. 
+- Search for an event here but can't find it and create an event. 
+- He limited the event to 40 people and created it at a certain place and time.
 
 # Mockups
 ## Landing Page
