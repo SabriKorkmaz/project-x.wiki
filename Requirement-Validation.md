@@ -2,9 +2,9 @@
 ## Scenario-1: Sabri is a computer trainer and wants to fill his time when he is not teaching. After a long search, he discovered the Project-x website. 
 On the landing page;
 - He saw a couple of meetings and services that he could attend. 
-- He clicked the 'what is a project-X button where is the bottom of the page.  \n
+- He clicked the 'what is a project-X button where is the bottom of the page.  <br>
 However, as a guest user,  
-- He couldn't do much and he realized he had to sign up. \n
+- He couldn't do much and he realized he had to sign up.<br>
 After signing up, 
 - He was able to open the details of the search result and create events etc.
 # Mockups
