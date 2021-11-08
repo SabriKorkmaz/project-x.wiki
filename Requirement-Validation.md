@@ -14,8 +14,8 @@ After signing up,
 
 # Mockups
 ## Landing Page
-![](https://github.com/SabriKorkmaz/project-x/documentation/img/1.png?raw=true)
+![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/documentation/img/1.png)
 ## Search Result
-![](https://github.com/SabriKorkmaz/project-x/documentation/img/2.png?raw=true)
+![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/documentation/img/2.png)
 ## Detail 
-![](https://github.com/SabriKorkmaz/project-x/documentation/img/3.png?raw=true)
+![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/documentation/img/3.png)
