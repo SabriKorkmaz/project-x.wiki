@@ -47,7 +47,7 @@
 |FR-32	|After users sign up to application, it shall be approved by the administrator user.                                 |
 |FR-33	|A proof of concept(PoC) shall be prepared with a document set that consists of at least 40.000 document from Pubmed.|
 ### Non-Functional Requirements
-|#   |	Requirement Description|
+| #   |	Requirement Description|
 |SR-1|	User shall be blocked after 10 invalid password attempt.|
 |SR-2|	Users' password shall be stored in database with MD5 hash.|
 |SR-3|	Users shall not be able to set a password less than 8 character.|
