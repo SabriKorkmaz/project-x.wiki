@@ -25,16 +25,13 @@
 |21	|Users shall tag scientific documents from PubMed website.                                                           |
 |22	|Users shall delete their tag from scientific documents from PubMed website.                                         |
 |23	|Users shall enter tag title and tag link in order to tag a document.                                                |
-|24	|Users shall be able to cancel tagging before completing it.                                                         |
-                                                                                                                
+|24	|Users shall be able to cancel tagging before completing it.                                                         |                                                                                                                
 |25	|Administrator user shall view all registered users.                                                                 |
 |26	|Administrator user shall delete a user.                                                                             |
 |27	|Administrator user shall view all offers created by users.                                                          |                                                                                                              
 |28	|Administrator user shall view all meetups created by users.                                                         |
 |29	|Administrator user shall view activities of other users.                                                            |
-|30	|Application shall warn user about not finding a document regarding searched keyword, if there is no document found  |
-
-                                                                              
+|30	|Application shall warn user about not finding a document regarding searched keyword, if there is no document found  |                                                                           
 |31	|The search function shall not work case sensitive.                                                                  |
 
 ### Non-Functional Requirements
