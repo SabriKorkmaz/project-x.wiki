@@ -19,7 +19,7 @@
 | 15 | Users can list their service attendees         |
 | 16 | Users will be gathering credits by hours they give service     |
 | 17 | Users will lose credits by hours they take service      |
-|FR-6	|Users shall search meetups and offerings from the project-x website.                                                |
+|18	|Users shall search meetups and offerings from the project-x website.                                                |
 |FR-7	|Users shall filter search results with type.                                                                        |
 |FR-8	|User shall not be able to search a keyword with more than 100 character.                                            |
 |FR-10	|Users shall tag scientific documents from PubMed website.                                                           |
@@ -47,7 +47,8 @@
 |FR-32	|After users sign up to application, it shall be approved by the administrator user.                                 |
 |FR-33	|A proof of concept(PoC) shall be prepared with a document set that consists of at least 40.000 document from Pubmed.|
 ### Non-Functional Requirements
-| #   |	Requirement Description|
+| #  |	Requirement Description |
+| -- | ----------- |
 |SR-1|	User shall be blocked after 10 invalid password attempt.|
 |SR-2|	Users' password shall be stored in database with MD5 hash.|
 |SR-3|	Users shall not be able to set a password less than 8 character.|
