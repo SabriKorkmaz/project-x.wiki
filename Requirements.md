@@ -19,33 +19,33 @@
 | 15 | Users can list their service attendees         |
 | 16 | Users will be gathering credits by hours they give service     |
 | 17 | Users will lose credits by hours they take service      |
-FR-6	Users shall search meetups and offerings from the project-x website.
-FR-7	Users shall filter search results with type.
-FR-8	User shall not be able to search a keyword with more than 100 character.
-FR-10	Users shall tag scientific documents from PubMed website.
-FR-11	Users shall delete their tag from scientific documents from PubMed website.
-FR-12	Users shall enter tag title and tag link in order to tag a document.
-FR-13	Users shall be able to cancel tagging before completing it.
-
-FR-17	Administrator user shall view all registered users.
-FR-18	Administrator user shall delete a user.
-FR-19	Administrator user shall view all offers created by users.
-
-FR-19	Administrator user shall view all meetups created by users.
-FR-20	Administrator user shall view activities of other users.
-FR-21	Application shall warn user about not finding a document regarding searched keyword, if there is no document found
-FR-22	Application shall have a tag button below each article
-FR-23	Application shall use Entrez to search and recall documents from Pubmed.
-FR-24	Application shall create a log after user tagged a document.
-FR-25	Application shall create a log after user searched a document.
-FR-26	Application shall create a log after user deleted a tag from a document.
-FR-27	Application shall retrieve title, abstract, authors, and keyword information for each document from Pubmed.
-FR-28	Application shall allow sign up.
-FR-29	Application shall allow login.
-FR-30	The search function shall not work case sensitive.
-FR-31	The search function shall be able to process multi-term words properly.
-FR-32	After users sign up to application, it shall be approved by the administrator user.
-FR-33	A proof of concept(PoC) shall be prepared with a document set that consists of at least 40.000 document from Pubmed.
+|FR-6	|Users shall search meetups and offerings from the project-x website.                                                |
+|FR-7	|Users shall filter search results with type.                                                                        |
+|FR-8	|User shall not be able to search a keyword with more than 100 character.                                            |
+|FR-10	|Users shall tag scientific documents from PubMed website.                                                           |
+|FR-11	|Users shall delete their tag from scientific documents from PubMed website.                                         |
+|FR-12	|Users shall enter tag title and tag link in order to tag a document.                                                |
+|FR-13	|Users shall be able to cancel tagging before completing it.                                                         |
+|       |                                                                                                                    |
+|FR-17	|Administrator user shall view all registered users.                                                                 |
+|FR-18	|Administrator user shall delete a user.                                                                             |
+|FR-19	|Administrator user shall view all offers created by users.                                                          |
+|       |                                                                                                                    |
+|FR-19	|Administrator user shall view all meetups created by users.                                                         |
+|FR-20	|Administrator user shall view activities of other users.                                                            |
+|FR-21	|Application shall warn user about not finding a document regarding searched keyword, if there is no document found  |
+|FR-22	|Application shall have a tag button below each article                                                              |
+|FR-23	|Application shall use Entrez to search and recall documents from Pubmed.                                            |
+|FR-24	|Application shall create a log after user tagged a document.                                                        |
+|FR-25	|Application shall create a log after user searched a document.                                                      |
+|FR-26	|Application shall create a log after user deleted a tag from a document.                                            |
+|FR-27	|Application shall retrieve title, abstract, authors, and keyword information for each document from Pubmed.         |
+|FR-28	|Application shall allow sign up.                                                                                    |
+|FR-29	|Application shall allow login.                                                                                      |
+|FR-30	|The search function shall not work case sensitive.                                                                  |
+|FR-31	|The search function shall be able to process multi-term words properly.                                             |
+|FR-32	|After users sign up to application, it shall be approved by the administrator user.                                 |
+|FR-33	|A proof of concept(PoC) shall be prepared with a document set that consists of at least 40.000 document from Pubmed.|
 ### Non-Functional Requirements
 |#|	Requirement Description|
 |SR-1|	User shall be blocked after 10 invalid password attempt.|
