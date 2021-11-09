@@ -1,4 +1,4 @@
-# Functional Requirements
+### Functional Requirements
 
 | #  | Description |
 | -- | ----------- |
@@ -19,3 +19,5 @@
 | 15 | Users can list their service attendees         |
 | 16 | Users will be gaither credits by hours they give service     |
 | 17 | Users will lose credits by hours they take service      |
+
+### Non-Functional Requirements
