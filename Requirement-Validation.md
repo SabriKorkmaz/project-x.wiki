@@ -12,10 +12,3 @@ After signing up,
 - Search for an event here but can't find it and create an event. 
 - He limited the event to 40 people and created it at a certain place and time.
 
-# Mockups
-## Landing Page
-![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/docs/img/1.png)
-## Search Result
-![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/docs/img/2.png)
-## Detail 
-![](https://raw.githubusercontent.com/SabriKorkmaz/project-x/main/docs/img/3.png)
