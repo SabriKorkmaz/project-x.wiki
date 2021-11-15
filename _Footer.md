@@ -1,0 +1,7 @@
+* [Home](https://github.com/SabriKorkmaz/project-x/wiki)
+* [Diary](https://github.com/SabriKorkmaz/project-x/wiki/Diary)
+* [Requirement-Elicitation](https://github.com/SabriKorkmaz/project-x/wiki/Requirement-Elicitation)
+* [Requirement-Validation](https://github.com/SabriKorkmaz/project-x/wiki/Requirement-Validation)
+* [Requirements](https://github.com/SabriKorkmaz/project-x/wiki/Requirements)
+* [Mockups](https://github.com/SabriKorkmaz/project-x/wiki/Mockups)
+* [Diagram](https://github.com/SabriKorkmaz/project-x/wiki/Diagram)
